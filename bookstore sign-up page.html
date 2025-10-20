@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous"
+    />
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        form {
+            margin: 40px auto;
+            width: 500px;
+            /* border: 1px solid; */
+            /* padding: 10px 30px; */
+        }
+
+        .form-head {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        img {
+            margin: 20px 0;
+        }
+
+        h2 {
+            font-size: 1.6em;
+            text-align: center;
+            margin-bottom: 30px;
+            /* width: 90%; */
+        }
+        label {
+            font-weight: 500;
+        }
+        input {
+            width: 100%;
+            margin: 5px 0 12px 0;
+            padding: 7px;
+            border-radius: 10px;
+            border: 1px solid rgba(0, 0, 0, 0.5);
+            font-size: .9em;
+        }
+        input:focus {
+            border: 1px solid rgb(240, 109, 130);
+            outline: 1px solid rgb(240, 109, 130);
+        }
+        button {
+            width: 100%;
+            background-color: rgb(240, 109, 130);
+            color: white;
+            font-size: 1.1em;
+            font-weight: 600;
+            padding: 7px;
+            border: none;
+            border-radius: 10px;
+            margin: 10px 0;
+            transition: .3s;
+        }
+
+        button:hover {
+            background-color: rgb(208, 86, 103);
+        }
+        button:active {
+            background-color: rgb(188, 86, 103);
+        }
+        p {
+            font-size: 1em;
+            font-weight: 500;
+            margin: 0;
+            /* width: 80%; */
+        }
+        .second {
+            font-size: 1.1em;
+        }
+        a {
+            text-decoration: none;
+            color: rgb(27,120,242);
+        }
+        footer .bottom{
+            padding: 20px 30px;
+        }
+        .footer-contact {
+            padding: 20px 10px 0;
+        }
+
+    </style>
+
+</head>
+<body>
+    <form action="">
+        <div class="form-head">
+            <img src="./Images/bookdiverseLogo.png" width="50">
+            <h2>Join Our Community Of Booksellers!</h2>
+        </div>
+
+        <label for="bookstoreName">Bookstore Name</label>
+        <input type="text" name="bookstoreName" placeholder="Bookstore Name" id="bookstoreName" required>
+        
+        <label for="ownername">Store Owner Full Name</label>
+        <input type="text" name="ownername" placeholder="Store Owner Full Name" id="ownername" required>
+        
+        <label for="email">Email</label>
+        <input type="email" name="email" placeholder="Email" id="email" required>
+        
+        <label for="passord">Password</label>
+        <input type="password" name="passord" placeholder="Password" id="passord" required>
+        
+        <label for="confirmPassord">Confirm Password</label>
+        <input type="password" name="confirmPassord" placeholder="Confirm Password" id="confirmPassord" required>
+        
+        <label for="location">Location</label>
+        <input type="text" name="location" placeholder="Location" id="location" required>
+        
+        <label for="storeAddress">Store Address</label>
+        <input type="text" name="storeAddress" placeholder="Store Address" id="storeAddress" required>
+
+        <button>Sign Up</button>
+
+        <p class="text-center">By signing up, you agree with our <a href="">terms</a>.</p>
+        <p class="text-center second">Already have an account? <a href="./login.html">Login</a>.</p>
+    </form>
+
+    <!--              Footer  -->
+       <footer class="d-flex flex-column">
+            <div class="top m-auto p-4">
+                <img src="./Images/bookdiverse2.png" width="200px">
+            </div>
+            <div class="bottom d-flex flex-column justify-content-center py-5">
+                <div
+                    class="bottom d-flex align-items-center justify-content-around"
+                >
+                    <div class="d-flex flex-column text-white mt-5">
+                        <h4 class="mb-4">Library</h4>
+                        <p>Genres</p>
+                        <p>Languages</p>
+                        <p>Authors</p>
+                    </div>
+                    <div class="d-flex flex-column text-white mt-5">
+                        <h4 class="mb-4">Company</h4>
+                        <p>About Us</p>
+                        <p>Help</p>
+                        <p>Become a Partner</p>
+                    </div>
+                    <div class="mt-5">
+                        <h4 class="text-white mb-4">Get the app</h4>
+                        <div
+                            class="img d-flex align-items-center gap-2 text-white"
+                        >
+                            <img src="./Images/appStore.png" alt="" />
+                            <img src="./Images/googlePlay.png" alt="" />
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="footer-contact d-flex align-items-top justify-content-between text-white"
+                >
+                    <div class="d-flex align-items-top gap-2">
+                        <p>Contact Us</p>
+                        <img src="" alt="" />
+                        <img src="" alt="" />
+                        <img src="" alt="" />
+                    </div>
+
+                    <p>Terms and Privacy</p>
+                    <p>Delivery and Returns</p>
+                </div>
+            </div>
+        </footer>
+</body>
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"
+    ></script>
+</html>

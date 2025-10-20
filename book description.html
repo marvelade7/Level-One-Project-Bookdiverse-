@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Book Description</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+        />
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="mobile.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <style>
+            nav {
+                margin-bottom: 40px;
+            }
+            li a {
+                color: black;
+            }
+            li a i {
+                color: black;
+            }
+            div i {
+                color: goldenrod;
+            }
+            div p {
+                width: 90%;
+                font-size: 1.1em;
+                text-align: justify;
+            }
+            .rating a {
+                text-decoration: none;
+                font-size: 1.2em;
+                color: rgb(55,113,200);
+            }
+            .stock button {
+                border: 2px solid black;
+                border-radius: 10px;
+                background-color: white;
+                font-size: 1.2em;
+                font-weight: 600;
+                padding: 7px 25px;
+                text-align: center;
+                /* width: 150px; */
+            }
+            .continue button {
+                padding: 15px 40px;
+                font-size: 1.7em;
+                border: 2px solid rgb(236, 142, 142);
+                border-radius: 20px;
+            }
+            .continue {
+                border-radius: 20px;
+            }
+        </style>
+
+    </head>
+    <body>
+        <header style="background: white;">
+            <nav>
+                <div class="left d-flex align-items-center">
+                    <img src="./Images/bookdiverse.png" width="150px" style="filter: invert();">
+                    <i
+                        class="bi bi-search py-1 px-2 fs-6 ms-5 bg-white text-dark shadow"
+                    ></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Bookstores</a></li>
+                    <li><a href="">Help</a></li>
+                    <li>
+                        <a href=""><i class="bi bi-heart"></i></a>
+                    </li>
+                    <li>
+                        <a href=""><i class="bi bi-cart3"></i></a>
+                    </li>
+                    <li>
+                        <a href="./landing page.html"><i class="bi bi-person"></i></a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="content d-flex flex-column justify-content-between align-items-center py-5 px-5">
+                <div class="top d-flex gap-5 justify-content-between align-items-start">
+                    <img src="./Images/realAmericans1.jpg" width="400px" style="margin: 0; height: 500px;">
+                    <div class="text-content">
+                        <div class="author">
+                            <h2 class="text-black">Real Americans<sub class="fs-6">(Hardcover)</sub></h2>
+                            <h2 class="text-black fs-2">By Rachel Khong</h2>
+                            <h4 class="fs-4 mt-">Genre: Fiction</h4>
+                        </div>
+                        <div class="rating d-flex align-items-center justify-content-between mb-3">
+                            <div>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span class="mx-2">7,000 ratings</span>
+                            </div>
+                            <a href="">See all ratings</a>
+                        </div>
+                        <div>
+                            <p>
+                                when twenty-two-year-old Lily Chen, an unpaid intern at a slick media company, 
+meets Matthew. Matthew is everything Lily is not: easygoing and
+effortlessly attractive, a native  East Coaster, and, most notably, 
+heir to a vast pharmaceutical empire. Lily couldn't be more different: 
+flat-broke, raised in Tampa, the only child of scientists who fled Mao's 
+Cultural Revolution. Despite all this, Lily and Matthew fall in love.
+                            </p>
+                            <p>
+                                In 2021, fifteen-year-old Nick Chen has never felt like he belonged 
+on the isolated Washington island where he lives with his single mother, Lily. 
+He can't shake the sense she's hiding something. 
+When Nick sets out to find his biological father, the journey 
+threatens to raise more questions than it provides answers.
+                            </p>
+                            <h3>In Stock</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="bottom">
+
+                </div>
+            </div>
+
+            <div class="d-flex align-items-center flex-column stock">
+                <div class="d-flex gap-5 justify-content-between">
+                    <button>Add to cart <i class="bi bi-cart3"></i></button>
+                    <button>Add to wishlist</button>
+                    <button>Hardcover(200) 10,183 Naira</button>
+                    <button>Softcover</button>
+                    <button>ebook</button>
+                    <button>Pdf</button>
+                </div>
+                <a href="" class="mt-5 continue shadow"><button >Continue Shopping</button></a>
+            </div>
+        </header>
+
+
+        <!--          Related Books section -->
+
+        <section>
+            <div
+                class="d-flex align-items-center justify-content-center gap-2"
+                id="heading"
+            >
+                <h1>Related Books</h1>
+            </div>
+            <div
+                id="release-card-section"
+                class="d-flex flex-wrap align-items-center justify-content-between"
+            >
+                <div
+                    class="release-card d-flex flex-column gap-0 align-items-center justify-content-between"
+                >
+                    <img src="./Images/coastRoad.jpg" alt="" />
+                    <p class="text-center">The Coast Road</p>
+                </div>
+                <div
+                    class="release-card d-flex flex-column justify-content-center align-items-center"
+                >
+                    <img src="./Images/goodbyeVitamins.jpg" />
+                    <p class="text-center">Goodbye Vitamin</p>
+                </div>
+                <div
+                    class="release-card d-flex flex-column justify-content-center align-items-center"
+                >
+                    <img src="./Images/ministryOfTime.jpg" alt="" />
+                    <p class="text-center">Ministry Of Time</p>
+                </div>
+                <div
+                    class="release-card d-flex flex-column justify-content-center align-items-center"
+                >
+                    <img src="./Images/chaosTrails.jpg" alt="" />
+                    <p class="text-center">Skandar and the Chaos Trial</p>
+                </div>
+                <div
+                    class="release-card d-flex flex-column justify-content-center align-items-center"
+                >
+                    <img src="./Images/akiosHouse.jpg" alt="" />
+                    <p class="text-center">Akio's House</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!--            Footer Section -->
+        <footer class="d-flex flex-column">
+            <div class="top m-auto p-4">
+                <img src="./Images/bookdiverse2.png" width="200px">
+            </div>
+            <div class="bottom d-flex flex-column justify-content-center py-5">
+                <div
+                    class="bottom d-flex align-items-center justify-content-around"
+                >
+                    <div class="d-flex flex-column text-white mt-5">
+                        <h4 class="mb-4">Library</h4>
+                        <p>Genres</p>
+                        <p>Languages</p>
+                        <p>Authors</p>
+                    </div>
+                    <div class="d-flex flex-column text-white mt-5">
+                        <h4 class="mb-4">Company</h4>
+                        <p>About Us</p>
+                        <p>Help</p>
+                        <p>Become a Partner</p>
+                    </div>
+                    <div class="mt-5">
+                        <h4 class="text-white mb-4">Get the app</h4>
+                        <div
+                            class="img d-flex align-items-center gap-2 text-white"
+                        >
+                            <img src="./Images/appStore.png" alt="" />
+                            <img src="./Images/googlePlay.png" alt="" />
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="footer-contact d-flex align-items-top justify-content-between text-white"
+                >
+                    <div class="d-flex align-items-top gap-2">
+                        <p>Contact Us</p>
+                        <img src="" alt="" />
+                        <img src="" alt="" />
+                        <img src="" alt="" />
+                    </div>
+
+                    <p>Terms and Privacy</p>
+                    <p>Delivery and Returns</p>
+                </div>
+            </div>
+        </footer>
+    </body>
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"
+    ></script>
+</html>

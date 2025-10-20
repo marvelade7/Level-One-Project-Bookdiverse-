@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Description</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        nav {
+            margin-bottom: 40px;
+        }
+
+        li a {
+            color: black;
+        }
+
+        li a i {
+            color: black;
+        }
+
+        div i {
+            color: goldenrod;
+        }
+
+        div p {
+            width: 90%;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        .rating a {
+            text-decoration: none;
+            font-size: 1.2em;
+            color: rgb(55, 113, 200);
+        }
+
+        .stock button {
+            border: 2px solid black;
+            border-radius: 10px;
+            background-color: white;
+            font-size: 1.2em;
+            font-weight: 600;
+            padding: 7px 25px;
+            text-align: center;
+            /* width: 150px; */
+        }
+
+        .continue button {
+            padding: 15px 40px;
+            font-size: 1.7em;
+            border: 2px solid rgb(236, 142, 142);
+            border-radius: 20px;
+        }
+
+        .continue {
+            border-radius: 20px;
+        }
+
+        div h2 {
+            font-size: 2.3em;
+
+        }
+
+        .fadee {
+            color: rgba(0, 0, 0, 0.2);
+        }
+
+        .fadee i {
+            color: rgba(0, 0, 0, 0.2);
+        }
+
+        h2 i {
+            color: black;
+        }
+
+        .quantity {
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 110px;
+            background-color: rgba(128, 128, 128, 0.2);
+            padding: 10px 7px;
+            border-radius: 5px;
+            /* margin-right: 10px; */
+        }
+
+        select {
+            background-color: rgba(128, 128, 128, 0.1);
+            border: none;
+        }
+
+        .del {
+            font-size: 1.2em;
+            color: rgb(236, 142, 142);
+            font-weight: 600;
+            width: 70px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .save:hover {
+            text-decoration: underline rgb(55, 113, 200);
+        }
+
+        .save {
+            font-size: 1.2em;
+            color: rgb(55, 113, 200);
+            font-weight: 600;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .del:hover {
+            text-decoration: underline rgb(243, 104, 127);
+        }
+
+        .content {
+            border: 1px solid rgba(0, 0, 0, 0.3);
+            border-radius: 7px;
+            margin: 30px;
+        }
+
+        .calculation {
+            display: flex;
+            flex-direction: column;
+            flex-basis: 20%;
+            align-items: center;
+        }
+
+        .price {
+            display: flex;
+            align-items: center;
+            width: 100%;
+        }
+
+        .price p {
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .total {
+            margin-top: 15px;
+            border-top: 2px solid;
+            padding-top: 10px;
+            font-weight: 600;
+        }
+
+        .total-items {
+            padding: 10px 50px;
+        }
+
+        .total-items p {
+            font-size: 2em;
+            font-weight: 600;
+        }
+
+        .amount {
+            flex-basis: 10%;
+            font-size: 2em;
+        }
+
+        .total-items button {
+            padding: 20px 50px;
+            border-radius: 20px;
+            font-size: 1.5em;
+            font-weight: 600;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            transition: .3s;
+        }
+
+        .total-items button:hover {
+            transform: scale(1.05);
+        }
+
+        .cont-btn {
+            background-color: white;
+            border: 2px solid rgb(243, 104, 127);
+        }
+
+        .proceed-btn {
+            border: none;
+            color: white;
+            background-color: rgb(243, 104, 127);
+        }
+    </style>
+
+</head>
+
+<body>
+    <header style="background: white;">
+        <nav>
+            <div class="left d-flex align-items-center">
+                <img src="./Images/bookdiverse.png" width="150px" style="filter: invert();">
+                <i class="bi bi-search py-1 px-2 fs-6 ms-5 bg-white text-dark shadow"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="">Home</a></li>
+                <li><a href="">Bookstores</a></li>
+                <li><a href="">Help</a></li>
+                <li>
+                    <a href=""><i class="bi bi-heart"></i></a>
+                </li>
+                <li>
+                    <a href=""><i class="bi bi-cart3"></i></a>
+                </li>
+                <li>
+                    <a href="./landing page.html"><i class="bi bi-person"></i></a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="d-flex align-items-center  justify-content-center gap-5">
+            <h2>Shopping Cart <i class="bi bi-chevron-right"></i></h2>
+            <h2 class="fadee">Order Complete <i class="bi bi-chevron-right"></i></h2>
+            <h2 class="fadee">Checkout Details</h2>
+        </div>
+
+        <!--                Real Americans Price -->
+        <div class="content d-flex justify-content-between align-items-top py-5 px-5">
+            <div class="top d-flex gap-5 justify-content-between align-items-start">
+                <img src="./Images/realAmericans1.jpg" width="130px" style="margin: 0;">
+                <div class="text-content">
+                    <div class="author">
+                        <h2 class="text-black">Real Americans<sup class="fs-6">(Hardcover)</sup></h2>
+                        <h2 class="text-black fs-2">By Rachel Khong</h2>
+                        <h4 class="fs-4 mt-">Genre: Fiction</h4>
+                        <div class="d-flex align-items-center mt-4 gap-5">
+                            <div class="quantity">
+                                <label for="quantity">Quantity: </label>
+                                <select name="quantity" id="">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </div>
+                            <p class="del me-0 mb-0">Delete</p>
+                            <p class="save ms-0 mb-0">Save for later</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="calculation">
+                <div class="price">
+                    <p>Price</p>
+                    <p>NGN10,183</p>
+                </div>
+                <div class="price">
+                    <p>Delivery Fee:</p>
+                    <p>NGN4,000</p>
+                </div>
+                <div class="price total">
+                    <p>Subtotal</p>
+                    <p>NGN14,183</p>
+                </div>
+            </div>
+        </div>
+
+        <!--                Atomic Habits Price -->
+        <div class="content d-flex justify-content-between align-items-top py-5 px-5">
+            <div class="top d-flex gap-5 justify-content-between align-items-start">
+                <img src="./Images/atomicHabits.jpg" width="130px" style="margin: 0;">
+                <div class="text-content">
+                    <div class="author">
+                        <h2 class="text-black">Atomic Habits<sup class="fs-6">(Paperback)</sup></h2>
+                        <h2 class="text-black fs-2">By James Clear</h2>
+                        <h4 class="fs-4 mt-">Genre: Fiction</h4>
+                        <div class="d-flex align-items-center mt-4 gap-5">
+                            <div class="quantity">
+                                <label for="quantity">Quantity: </label>
+                                <select name="quantity" id="">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </div>
+                            <p class="del me-0 mb-0">Delete</p>
+                            <p class="save ms-0 mb-0">Save for later</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="calculation">
+                <div class="price">
+                    <p>Price</p>
+                    <p>NGN3,700</p>
+                </div>
+                <div class="price">
+                    <p>Delivery Fee:</p>
+                    <p>NGN4,000</p>
+                </div>
+                <div class="price total">
+                    <p>Subtotal</p>
+                    <p>NGN7,700</p>
+                </div>
+            </div>
+        </div>
+        <!--                Total Items -->
+        <div class="total-items d-flex flex-column gap-4">
+            <div class="d-flex align-items-center justify-content-between">
+                <p>Total (2 Items)</p>
+                <p class="amount">NGN21,883</p>
+            </div>
+            <div class="d-flex align-items-center justify-content-between btnn">
+                <button class="cont-btn">Continue Shopping</button>
+                <button class="proceed-btn">Proceed To Checkout</button>
+            </div>
+        </div>
+
+    </header>
+
+
+    <!--          Customers Who Bought the   Items section -->
+
+    <section>
+        <div class="d-flex align-items-center justify-content-center gap-2" id="heading">
+            <h1>Customers who bought this items also bought</h1>
+        </div>
+        <div id="release-card-section" class="d-flex flex-wrap align-items-center justify-content-between">
+            <div class="release-card d-flex flex-column gap-0 align-items-center justify-content-between">
+                <img src="./Images/richDad.jpg" alt="" />
+                <p class="text-center">Rich Dad, Poor Dad</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/powerOfHabit.jpg" />
+                <p class="text-center">The Power Of Habits</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/talkToAnyone.png" alt="" />
+                <p class="text-center">How To Talk To Anyone, Anytime, Anywhere</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/chaosTrails.jpg" alt="" />
+                <p class="text-center">Skandar and the Chaos Trial</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/akiosHouse.jpg" alt="" />
+                <p class="text-center">Akio's House</p>
+            </div>
+        </div>
+    </section>
+
+    <!--            Footer Section -->
+    <footer class="d-flex flex-column">
+        <div class="top m-auto p-4">
+            <img src="./Images/bookdiverse2.png" width="200px">
+        </div>
+        <div class="bottom d-flex flex-column justify-content-center py-5">
+            <div class="bottom d-flex align-items-center justify-content-around">
+                <div class="d-flex flex-column text-white mt-5">
+                    <h4 class="mb-4">Library</h4>
+                    <p>Genres</p>
+                    <p>Languages</p>
+                    <p>Authors</p>
+                </div>
+                <div class="d-flex flex-column text-white mt-5">
+                    <h4 class="mb-4">Company</h4>
+                    <p>About Us</p>
+                    <p>Help</p>
+                    <p>Become a Partner</p>
+                </div>
+                <div class="mt-5">
+                    <h4 class="text-white mb-4">Get the app</h4>
+                    <div class="img d-flex align-items-center gap-2 text-white">
+                        <img src="./Images/appStore.png" alt="" />
+                        <img src="./Images/googlePlay.png" alt="" />
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-contact d-flex align-items-top justify-content-between text-white">
+                <div class="d-flex align-items-top gap-2">
+                    <p>Contact Us</p>
+                    <img src="" alt="" />
+                    <img src="" alt="" />
+                    <img src="" alt="" />
+                </div>
+
+                <p>Terms and Privacy</p>
+                <p>Delivery and Returns</p>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</html>

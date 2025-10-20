@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        ul {
+            gap: 100px;
+        }
+
+        @media (min-width:631px) and (max-width:930px) {
+            ul {
+                gap: 50px;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <header style="background-image: url(./Images/homePageHero1.png);">
+        <nav>
+            <div class="left d-flex align-items-center">
+                <img src="./Images/bookdiverse.png" width="200px">
+                <i id="search-icon" class="bi bi-search bg-white text-dark"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="">Bookstores</a></li>
+                <li><a href="">Help</a></li>
+                <li>
+                    <a href=""><i class="bi bi-heart"></i></a>
+                </li>
+                <li>
+                    <a href=""><i class="bi bi-cart3"></i></a>
+                </li>
+                <li>
+                    <a href="./landing page.html"><i class="bi bi-person"></i></a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="content">
+            <h2 class="text-white text-center">
+                Shop At Your Convenience - Anytime, Anywhere
+            </h2>
+        </div>
+    </header>
+
+    <!--          Genres section -->
+
+    <section>
+        <h1>Browse Genres</h1>
+        <div id="card-section" class="d-flex justify-content-center align-items-center flex-wrap my-5">
+            <div class="card text-bg-dark p-0">
+                <img src="./Images/romance.png" height="250px" class="card-img" alt="..." />
+                <div class="card-img-overlay px-0">
+                    <h5 class="card-title text-center py-2">Romance</h5>
+                </div>
+            </div>
+            <div class="card text-bg-dark p-0">
+                <img src="./Images/action&adventure.png" height="250px" class="card-img" alt="..." />
+                <div class="card-img-overlay px-0">
+                    <h5 class="card-title text-center py-2">
+                        Action & Adventure
+                    </h5>
+                </div>
+            </div>
+            <div class="card text-bg-dark p-0">
+                <img src="./Images/childrenBooks.png" height="250px" class="card-img" alt="..." />
+                <div class="card-img-overlay px-0">
+                    <h5 class="card-title text-center py-2">
+                        Children Books
+                    </h5>
+                </div>
+            </div>
+            <div class="card text-bg-dark p-0">
+                <img src="./Images/educationalBooks.png" height="250px" class="card-img" alt="..." />
+                <div class="card-img-overlay px-0">
+                    <h5 class="card-title text-center py-2">
+                        Educational Books
+                    </h5>
+                </div>
+            </div>
+            <div class="card text-bg-dark p-0">
+                <img src="./Images/christianBooks.png" height="250px" class="card-img" alt="..." />
+                <div class="card-img-overlay px-0">
+                    <h5 class="card-title text-center py-2">
+                        Christian Books
+                    </h5>
+                </div>
+            </div>
+            <div class="card text-bg-dark p-0">
+                <img src="./Images/scienceFiction.png" height="250px" class="card-img" alt="..." />
+                <div class="card-img-overlay px-0">
+                    <h5 class="card-title text-center py-2">
+                        Science Fiction
+                    </h5>
+                </div>
+            </div>
+            <div class="card text-bg-dark p-0">
+                <img src="./Images/history.png" height="250px" class="card-img" alt="..." />
+                <div class="card-img-overlay px-0">
+                    <h5 class="card-title text-center py-2">
+                        History & Biography
+                    </h5>
+                </div>
+            </div>
+            <div class="card text-bg-dark p-0">
+                <img src="./Images/articles.png" height="250px" class="card-img" alt="..." />
+                <div class="card-img-overlay px-0">
+                    <h5 class="card-title text-center py-2">Articles</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--          New Release section -->
+
+    <section class="new-release">
+        <div class="d-flex align-items-center justify-content-center gap-2" id="heading">
+            <h1>New Release</h1>
+            <a href="">(View all)</a>
+        </div>
+        <div id="release-card-section" class="a d-flex p align-items-center justify-content-between">
+            <div class="release-card d-flex flex-column gap-0 align-items-center">
+                <img src="./Images/realAmericans1.jpg" alt="" />
+                <p>Real Americans</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/legendOfZita1.jpg" />
+                <p class="mt-0">Legend Of Zita The Spacegirl</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/onCalvaryHill.jpg" alt="" />
+                <p>On Calvary's hill</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/dune.jpg" alt="" />
+                <p>Dune</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/theOnlyBrave.jpg" alt="" />
+                <p>Only the brave</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/onCalvaryHill.jpg" alt="" />
+                <p>On Calvary's hill</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/dune.jpg" alt="" />
+                <p>Dune</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/theOnlyBrave.jpg" alt="" />
+                <p>Only the brave</p>
+            </div>
+        </div>
+    </section>
+
+    <!--          Best Sellers section -->
+    <section class="best-sellers">
+        <div class="d-flex align-items-center justify-content-center gap-0" id="heading">
+            <h1>Best Sellers</h1>
+            <a href="">(View all)</a>
+        </div>
+        <div id="release-card-section" class="d-flex flex-wrap align-items-center justify-content-between">
+            <div class="release-card d-flex flex-column gap-0 align-items-center">
+                <img src="./Images/mindGames.jpg" alt="" />
+                <p>Mind Games</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/kingdomOfBones.jpg" />
+                <p class="mt-0">Kingdom Of Bones</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/gameOfThrone.jpg" alt="" />
+                <p>A game Of Thrones</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/decisive1.jpg" alt="" />
+                <p>Decisive</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/americanah.jpg" alt="" />
+                <p>Americanah</p>
+            </div>
+            <div class="release-card d-flex flex-column gap-0 align-items-center">
+                <img src="./Images/atomicHabits.jpg" alt="" />
+                <p>Atomic Habits</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/shogun.jpg" />
+                <p class="mt-0">Shogun</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/diana.jpg" alt="" />
+                <p>Diana</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/theLittlePrince1.jpg" alt="" />
+                <p>The Little Prince</p>
+            </div>
+            <div class="release-card d-flex flex-column justify-content-center align-items-center">
+                <img src="./Images/whyYouAct.jpg" alt="" />
+                <p>Why You Act The Way You Do</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="app-section d-flex align-items-center justify-content-between gap-5">
+        <div class="left">
+            <div class="text text-white">
+                <h4 class="fs-2">Shop on the go</h4>
+                <h4 class="fs-2 mb-3">
+                    Introducing the BOOKDIVERSE Mobile app
+                </h4>
+            </div>
+            <div class="store-img">
+                <img src="./Images/appStore.png" alt="" />
+                <img src="/Images/googlePlay.png" alt="" />
+            </div>
+        </div>
+        <div class="images d-flex justify-content-center">
+            <img src="./Images/phone11-removebg-preview.png" alt="" width="150px" />
+            <img src="./Images/phone22-removebg-preview.png" alt="" width="150px" />
+        </div>
+    </section>
+
+    <!--            Book Sellers Section -->
+
+    <section>
+        <div class="d-flex align-items-center justify-content-center mb-3" id="heading">
+            <h1>Bookstores</h1>
+            <a href="">(View all)</a>
+        </div>
+        <div id="book-sellers" class="d-flex flex-wrap align-items-center justify-content-between">
+            <div id="book-seller" class="release-card d-flex flex-column align-items-center">
+                <img src="./Images/bookitBookstore.jpg" alt="" />
+                <h4>Bookit Bookstore</h4>
+                <div class="d-flex align-items-top gap-2">
+                    <p>4.8</p>
+                    <i class="bi bi-star-fill"></i>
+                    <p>Ratings</p>
+                </div>
+                <p class="text-black">
+                    Location: <span>Ogb, Oyo st.</span>
+                </p>
+                <p><a href="">Visit</a></p>
+            </div>
+            <div id="book-seller" class="release-card d-flex flex-column align-items-center">
+                <img src="./Images/delightBookstore.jpg" />
+                <h4>Delight Bookstore</h4>
+                <div class="d-flex align-items-top gap-2">
+                    <p>4.5</p>
+                    <i class="bi bi-star-fill"></i>
+                    <p>Ratings</p>
+                </div>
+                <p class="text-black">
+                    Location: <span>PH, Rivers st.</span>
+                </p>
+                <p><a href="">Visit</a></p>
+            </div>
+            <div id="book-seller" class="release-card d-flex flex-column align-items-center">
+                <img src="./Images/litbooksBookstore.jpg" alt="" />
+                <h4>Litbook Bookstore</h4>
+                <div class="d-flex align-items-top gap-2">
+                    <p>4.9</p>
+                    <i class="bi bi-star-fill"></i>
+                    <p>Ratings</p>
+                </div>
+                <p class="text-black">
+                    Location: <span>Kano, Kano st.</span>
+                </p>
+                <p><a href="">Visit</a></p>
+            </div>
+            <div id="book-seller" class="release-card d-flex flex-column align-items-center">
+                <img src="./Images/graceBookstore1.jpg" alt="" />
+                <h4>Grace Bookstore</h4>
+                <div class="d-flex align-items-top gap-2">
+                    <p>4.4</p>
+                    <i class="bi bi-star-fill"></i>
+                    <p>Ratings</p>
+                </div>
+                <p class="text-black">
+                    Location: <span>Achara, Enugu st.</span>
+                </p>
+                <p><a href="">Visit</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="d-flex flex-column">
+        <div class="top m-auto p-4">
+            <img src="./Images/bookdiverse2.png" width="200px">
+        </div>
+        <div class="bottom d-flex flex-column justify-content-center py-5">
+            <div class="bottom d-flex align-items-center justify-content-around">
+                <div class="d-flex flex-column text-white mt-5">
+                    <h4 class="mb-4">Library</h4>
+                    <p>Genres</p>
+                    <p>Languages</p>
+                    <p>Authors</p>
+                </div>
+                <div class="d-flex flex-column text-white mt-5">
+                    <h4 class="mb-4">Company</h4>
+                    <p>About Us</p>
+                    <p>Help</p>
+                    <p>Become a Partner</p>
+                </div>
+                <div class="mt-5">
+                    <h4 class="text-white mb-4">Get the app</h4>
+                    <div class="img d-flex align-items-center gap-2 text-white">
+                        <img src="./Images/appStore.png" alt="" />
+                        <img src="./Images/googlePlay.png" alt="" />
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-contact d-flex align-items-top justify-content-between text-white">
+                <div class="d-flex align-items-top gap-2">
+                    <p>Contact Us</p>
+                    <img src="" alt="" />
+                    <img src="" alt="" />
+                    <img src="" alt="" />
+                </div>
+
+                <p>Terms and Privacy</p>
+                <p>Delivery and Returns</p>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mobile.css">
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet"> -->
+    <style>
+        .sidebar {
+            position: fixed;
+            background-color: #f3687f;
+            width: 350px;
+            height: 100vh;
+            color: white;
+            padding: 20px 30px;
+            bottom: 0;
+        }
+
+        .sidebar h4 {
+            font-size: 1.5em;
+        }
+
+        li {
+            display: flex;
+            width: 100%;
+        }
+
+        li a {
+            font-size: 1.2em;
+            font-weight: 500;
+            padding: 7px 12px;
+            transition: .2s;
+            width: 100%;
+        }
+
+        li:hover {
+            border-bottom: 1px solid white;
+            background-color: rgba(128, 128, 128, 0.2);
+            border-radius: 10px;
+        }
+
+        li img {
+            margin-bottom: 5px;
+        }
+
+        div i {
+            width: 40px;
+        }
+
+        div h2 {
+            font-size: 2.5em;
+        }
+
+        div p {
+            font-size: 1.1em;
+        }
+
+        #body {
+            margin-left: 360px;
+            flex-basis: 100%;
+        }
+        p{
+            margin: 0;
+        }
+    </style>
+
+</head>
+
+<body class="d-flex">
+    <div class="sidebar d-flex flex-column align-items-start justify-content-left">
+        <div class="d-flex align-item-start justify-content-between gap-2">
+            <img src="./Images/bookitBookstore.jpg" width="80" height="70" style="border-radius: 100%;">
+            <div>
+                <h4 class="mt-2 mb-0 fw-bold">Bookit Bookstore</h4>
+                <p style="font-size: 1em;">bookitbookstore@gmail.com</p>
+            </div>
+        </div>
+        <ul class="d-flex flex-column gap-5 align-items-start mt-4 ps-0 w-100">
+            <li><a href=""><img src="./Icons/category.png" alt=""> Dashboard</a></li>
+            <li><a href=""><img src="./Icons/bag-2.png" alt=""> Add Products</a></li>
+            <li><a href=""><img src="./Icons/bag-2.png" alt=""> Products</a></li>
+            <li><a href=""><img src="./Icons/message.png" alt=""> Messages</a></li>
+            <li><a href=""><img src="./Icons/user.png" alt=""> Customers</a></li>
+            <li><a href=""><img src="./Icons/setting-2.png" alt=""> Setting</a></li>
+        </ul>
+    </div>
+
+    <div class="d-flex flex-column w-100 p-5" id="body">
+        <i class="bi bi-search py-1 px-2 fs-5 bg-white text-dark shadow rounded-5"></i>
+        <div class="d-flex my-5 align-items-start justify-content-between">
+            <div>
+                <h2>Welcome Back Bookit Bookstore.</h2>
+                <p>Here’s what is happening in your store.</p>
+            </div>
+            <div class="d-flex align-items-center border border-dark rounded px-3 h-50">
+                <img src="./Icons/calendar.png" alt="">
+                <p class="mb-0 ms-3">July 21th to 27th</p>
+            </div>
+        </div>
+
+        <div class="d-flex my-4 gap-4">
+            <div class="card border-0 text-center d-flex align-items-center py-4 px-2 shadow"
+                style="background-color: rgb(252,240,228);">
+                <p class="fw-bold mb-2" style="font-size: .9em;">Total Sales</p>
+                <div class="d-flex gap-3 mt-0">
+                    <img src="./Icons/document-text.png" height="40">
+                    <p class="fs-3 fw-bold mb-0">N78,509</p>
+                </div>
+            </div>
+            <div class="card border-0 text-center d-flex align-items-center py-4 px-2 shadow"
+                style="background-color: rgb(237,245,232);">
+                <p class="fw-bold mb-2" style="font-size: .9em;">Total Orders</p>
+                <div class="d-flex gap-3 mt-0">
+                    <img src="./Icons/document-text.png" height="40">
+                    <p class="fs-3 fw-bold mb-0">5209</p>
+                </div>
+            </div>
+            <div class="card border-0 text-center d-flex align-items-center py-4 px-2 shadow"
+                style="background-color: rgb(234,240,254);">
+                <p class="fw-bold mb-2" style="font-size: .9em;">New Customers</p>
+                <div class="d-flex gap-3 mt-0">
+                    <img src="./Icons/mdi_account-outline.png" height="40">
+                    <p class="fs-3 fw-bold mb-0">509</p>
+                </div>
+            </div>
+            <div class="card border-0 text-center d-flex align-items-center py-4 px-2 shadow"
+                style="background-color: rgb(236,245,244);">
+                <p class="fw-bold mb-2" style="font-size: .9em;">Products</p>
+                <div class="d-flex gap-3 mt-0">
+                    <img src="./Icons/document-text.png" height="40">
+                    <p class="fs-3 fw-bold mb-0">8,509</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex my-5 align-items-start gap-4">
+            <img src="./Images/analysis.png" width="700" height="500px" class="rounded-3 shadow">
+            <div class="d-flex flex-column w-100 border-0 shadow rounded-3 py-3 px-3 gap-3">
+                <h4 class="text-center fw-bold fs-6 mb-4">Most Selling Products</h4>
+                <div class="d-flex align-items-top justify-content-between">
+                    <div class="d-flex align-items-top  gap-2">
+                        <img src="./Images/realAmericans1.jpg" width="40">
+                        <div class="d-flex flex-column">
+                            <h6 style="font-size: 1em;" class="fw-bold">Real Americans</h6>
+                            <p style="font-size: .8em;" class="fw-bold">ID:23189</p>
+                        </div>
+                    </div>
+                    <p class="p-2 m-0 border rounded-2 h-25" style="background-color: rgba(128, 128, 128, 0.3); font-size: .8em;">128 Sales</p>
+                </div>
+                <div class="d-flex align-items-top justify-content-between">
+                    <div class="d-flex align-items-top  gap-2">
+                        <img src="./Images/realAmericans1.jpg" width="40">
+                        <div class="d-flex flex-column">
+                            <h6 style="font-size: 1em;" class="fw-bold">Real Americans</h6>
+                            <p style="font-size: .8em;" class="fw-bold">ID:23189</p>
+                        </div>
+                    </div>
+                    <p class="p-2 m-0 border rounded-2 h-25" style="background-color: rgba(128, 128, 128, 0.3); font-size: .8em;">128 Sales</p>
+                </div>
+                <div class="d-flex align-items-top justify-content-between">
+                    <div class="d-flex align-items-top  gap-2">
+                        <img src="./Images/realAmericans1.jpg" width="40">
+                        <div class="d-flex flex-column">
+                            <h6 style="font-size: 1em;" class="fw-bold">Real Americans</h6>
+                            <p style="font-size: .8em;" class="fw-bold">ID:23189</p>
+                        </div>
+                    </div>
+                    <p class="p-2 m-0 border rounded-2 h-25" style="background-color: rgba(128, 128, 128, 0.3); font-size: .8em;">128 Sales</p>
+                </div>
+                <div class="d-flex align-items-top justify-content-between">
+                    <div class="d-flex align-items-top  gap-2">
+                        <img src="./Images/realAmericans1.jpg" width="40">
+                        <div class="d-flex flex-column">
+                            <h6 style="font-size: 1em;" class="fw-bold">Real Americans</h6>
+                            <p style="font-size: .8em;" class="fw-bold">ID:23189</p>
+                        </div>
+                    </div>
+                    <p class="p-2 m-0 border rounded-2 h-25" style="background-color: rgba(128, 128, 128, 0.3); font-size: .8em;">128 Sales</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="py-4 px-3 mt-5 d-flex flex-column rounded-2 shadow">
+            <div class="d-flex justify-content-between align-items-center">
+                <h4 class="fs-5 fw-bold">Recent Orders</h4>
+                <button class="btn shadow ">View all</button>
+            </div>
+            <div class="d-flex justify-content-between align-items-center rounded-2 shadow mt-3 px-4 py-5" style="background-color: rgb(242,248,255);">
+                <p class="fw-bolder">#</p>
+                <p class="fw-bold">Product</p>
+                <p class="fw-bold">Customer</p>
+                <p class="fw-bold">Order ID</p>
+                <p class="fw-bold">Date</p>
+                <p class="fw-bold">Status</p>
+            </div>
+            <div class="d-flex justify-content-between align-items-center rounded-2 shadow m3 px-4 py-3">
+                <p class="fw-bolder fs-6">1</p>
+                <p class="fs-6"><img src="./Images/realAmericans1.jpg" width="50"> Real Americans</p>
+                <p class="fs-6">John Doe</p>
+                <p class="fs-6">ID:23189</p>
+                <p class="fs-6">24th July, 2024</p>
+                <p class="border border-warning border-2 fs-6 rounded-4 py-1 px-3 text-warning fw-bold">Pending</p>
+            </div>
+            <div class="d-flex justify-content-between align-items-center rounded-2 shadow m3 px-4 py-3">
+                <p class="fw-bolder fs-6">1</p>
+                <p class="fs-6"><img src="./Images/realAmericans1.jpg" width="50"> Real Americans</p>
+                <p class="fs-6">John Doe</p>
+                <p class="fs-6">ID:23189</p>
+                <p class="fs-6">24th July, 2024</p>
+                <p class="border border-danger border-2 fs-6 rounded-4 py-1 px-3 text-danger fw-bold">Cancelled</p>
+            </div>
+            <div class="d-flex justify-content-between align-items-center rounded-2 shadow m3 px-4 py-3">
+                <p class="fw-bolder fs-6">1</p>
+                <p class="fs-6"><img src="./Images/realAmericans1.jpg" width="50"> Real Americans</p>
+                <p class="fs-6">John Doe</p>
+                <p class="fs-6">ID:23189</p>
+                <p class="fs-6">24th July, 2024</p>
+                <p class="border border-primary border-2 fs-6 rounded-4 py-1 px-3 text-primary fw-bold">Shipped</p>
+            </div>
+            <div class="d-flex justify-content-between align-items-center rounded-2 shadow m3 px-4 py-3">
+                <p class="fw-bolder fs-6">1</p>
+                <p class="fs-6"><img src="./Images/realAmericans1.jpg" width="50"> Real Americans</p>
+                <p class="fs-6">John Doe</p>
+                <p class="fs-6">ID:23189</p>
+                <p class="fs-6">24th July, 2024</p>
+                <p class="border border-success border-2 fs-6 rounded-4 py-1 px-3 text-success fw-bold">Delivered</p>
+            </div>
+        </div>
+
+        <div class=" my-5 d-flex flex-column w-50 shadow px-4 py-3 gap-3" style="background-color: rgb(255,253,253);">
+            <h2 class="text-center shadow fs-5 fw-bold py-3 mb-3">Weekly Top Customers</h2>
+            <div class="d-flex align-items-top justify-content-between">
+                <div class="d-flex align-items-top gap-2">
+                    <img src="./Images/johnDoe.jpg" width="70" style="border-radius: 100%;">
+                    <div>
+                        <p class=" fw-bold">John Doe</p>
+                        <p class="fs-6 fw-bold">7 Orders</p>
+                    </div>
+                </div>
+                <button class=" h-50 border-0 shadow py-1 px-4 bg-white">View</button>
+            </div>
+            <div class="d-flex align-items-top justify-content-between">
+                <div class="d-flex align-items-top gap-2">
+                    <img src="./Images/sarahAllen.jpg" width="70" style="border-radius: 100%;">
+                    <div>
+                        <p class=" fw-bold">Sarah Allen</p>
+                        <p class="fs-6 fw-bold">7 Orders</p>
+                    </div>
+                </div>
+                <button class=" h-50 border-0 shadow bg-white py-1 px-4">View</button>
+            </div>
+            <div class="d-flex align-items-top justify-content-between">
+                <div class="d-flex align-items-top gap-2">
+                    <img src="./Images/michaelKing.jpg" width="70" style="border-radius: 100%;">
+                    <div>
+                        <p class=" fw-bold">Michael King</p>
+                        <p class="fs-6 fw-bold">5 Orders</p>
+                    </div>
+                </div>
+                <button class=" h-50 border-0 shadow py-1 px-4 bg-white">View</button>
+            </div>
+            <div class="d-flex align-items-top justify-content-between">
+                <div class="d-flex align-items-top gap-2">
+                    <img src="./Images/laylaDay.jpg" width="70" style="border-radius: 100%;">
+                    <div>
+                        <p class=" fw-bold">Layla Day</p>
+                        <p class="fs-6 fw-bold">3 Orders</p>
+                    </div>
+                </div>
+                <button class=" h-50 border-0 shadow py-1 px-4 bg-white">View</button>
+            </div>
+        </div>
+    </div>
+
+    <!--            Footer -->
+    <!-- <footer class="d-flex flex-column">
+        <div class="top m-auto p-4">
+            <img src="./Images/bookdiverse2.png" width="200px">
+        </div>
+        <div class="bottom d-flex flex-column justify-content-center py-5">
+            <div class="bottom d-flex align-items-center justify-content-around">
+                <div class="d-flex flex-column text-white mt-5">
+                    <h4 class="mb-4">Library</h4>
+                    <p>Genres</p>
+                    <p>Languages</p>
+                    <p>Authors</p>
+                </div>
+                <div class="d-flex flex-column text-white mt-5">
+                    <h4 class="mb-4">Company</h4>
+                    <p>About Us</p>
+                    <p>Help</p>
+                    <p>Become a Partner</p>
+                </div>
+                <div class="mt-5">
+                    <h4 class="text-white mb-4">Get the app</h4>
+                    <div class="img d-flex align-items-center gap-2 text-white">
+                        <img src="./Images/appStore.png" alt="" />
+                        <img src="./Images/googlePlay.png" alt="" />
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-contact d-flex align-items-top justify-content-between text-white">
+                <div class="d-flex align-items-top gap-2">
+                    <p>Contact Us</p>
+                    <img src="" alt="" />
+                    <img src="" alt="" />
+                    <img src="" alt="" />
+                </div>
+
+                <p>Terms and Privacy</p>
+                <p>Delivery and Returns</p>
+            </div>
+        </div>
+    </footer> -->
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</html>
