@@ -42,7 +42,7 @@
             font-weight: 500;
         }
 
-        input {
+        input, .password-icon {
             width: 100%;
             margin: 5px 0 12px 0;
             padding: 7px;
@@ -51,7 +51,35 @@
             font-size: .9em;
         }
 
+        .password-icon input {
+            border: none;
+            outline: none;
+            font-size: 1em;
+            margin: 0;
+            padding: 0 5px;
+            height: 100%;
+        }
+
+        .password-icon input:focus {
+            border: none;
+            outline: none;
+        }
+
+        .password-icon {
+            display: flex;
+            align-items: center;
+        }
+
+        .password-icon i {
+            cursor: pointer;
+        }
+
         input:focus {
+            border: 1px solid rgb(240, 109, 130);
+            outline: 1px solid rgb(240, 109, 130);
+        }
+
+        .password-icon:focus-within {
             border: 1px solid rgb(240, 109, 130);
             outline: 1px solid rgb(240, 109, 130);
         }
@@ -81,7 +109,6 @@
             font-size: 1em;
             font-weight: 500;
             margin: 0;
-            /* width: 80%; */
         }
 
         .second {
@@ -118,10 +145,16 @@
         <input type="email" name="email" placeholder="Email" id="email" required>
 
         <label for="passord">Password</label>
-        <input type="password" name="passord" placeholder="Password" id="passord" required>
+        <div class="password-icon">
+            <input type="password" name="passord" placeholder="Password" id="passord" required>
+            <i class="bi bi-eye-slash"></i>
+        </div>
 
         <label for="confirmPassord">Confirm Password</label>
-        <input type="password" name="confirmPassord" placeholder="Confirm Password" id="confirmPassord" required>
+        <div class="password-icon">
+            <input type="password" name="confirmPassord" placeholder="Confirm Password" id="confirmPassord" required>
+            <i class="bi bi-eye-slash"></i>
+        </div>
 
         <a href=""><button>Sign Up</button></a>
 

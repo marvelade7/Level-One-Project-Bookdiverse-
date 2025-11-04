@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Book Description</title>
+    <title>Order Complete</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
@@ -16,6 +16,59 @@
         rel="stylesheet">
 
     <style>
+        @media (min-width:1025px) and (max-width:1200px) {
+            body #contact {
+                width: 600px;
+            }
+            body #update {
+                width: 500px;
+            }
+        }
+
+
+        @media (min-width:577px) and (max-width:1024px) {
+            section {
+                align-items: center;
+                flex-direction: column;
+            }
+
+            .fadee {
+                display: none;
+            }
+
+            body #contact,
+            body #update {
+                width: 100%;
+            }
+
+            body button {
+                font-size: 1.1em;
+                /* padding: 10px; */
+            }
+        }
+
+        @media screen and (max-width:576px) {
+            section {
+                align-items: center;
+                flex-direction: column;
+            }
+
+            .fadee {
+                display: none;
+            }
+
+            body #contact,
+            body #update {
+                width: 100%;
+            }
+
+            body button {
+                width: 80%;
+                font-size: 1.1em;
+                padding: 10px;
+            }
+        }
+
         nav {
             margin-bottom: 40px;
         }
@@ -193,6 +246,7 @@
         .author {
             font-size: .8em;
         }
+
         button {
             background-color: white;
             padding: 15px 30px;
@@ -211,7 +265,7 @@
         <nav>
             <div class="left d-flex align-items-center">
                 <img src="./Images/bookdiverse.png" width="150px" style="filter: invert()" />
-                <i class="bi bi-search py-1 px-2 fs-6 ms-5 bg-white text-dark shadow"></i>
+                <i id="search-icon" class="bi bi-search bg-white text-dark shadow"></i>
             </div>
             <ul class="nav-links">
                 <li><a href="">Home</a></li>
@@ -233,8 +287,8 @@
             <h2 class="fadee">
                 Shopping Cart <i class="bi bi-chevron-right"></i>
             </h2>
-            <h2 class="fadee">Order Complete <i class="bi bi-chevron-right"></i></h2>
-            <h2>Checkout Details</h2>
+            <h2 class="fadee">Checkout Details <i class="bi bi-chevron-right"></i></h2>
+            <h2>Order Complete</h2>
         </div>
     </header>
 

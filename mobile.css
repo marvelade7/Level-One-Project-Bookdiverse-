@@ -1,8 +1,8 @@
-@media (min-width:1025px) and (max-width:1440px) {
+@media (min-width: 1025px) and (max-width: 1440px) {
     ul {
-        gap:30px;
+        gap: 30px;
     }
-    
+
     header h2 {
         font-size: 2em;
     }
@@ -27,7 +27,8 @@
     .release-card img {
         width: 50%;
     }
-    .best-sellers .release-card, .available .release-card {
+    .best-sellers .release-card,
+    .available .release-card {
         width: 33%;
     }
     .app-section {
@@ -70,9 +71,24 @@
     .footer-contact p {
         margin-bottom: 0;
     }
+
+    /*              book description page responsiveness */
+    .stock {
+        padding: 0 20px;
+        width: 100%;
+    }
+    body .stock button {
+        width: 30%;
+        font-size: 1em;
+        padding: 10px 15px;
+    }
+    body .continue button {
+        padding: 12px 50px;
+        width: 100%;
+    }
 }
 
-@media (min-width:769px) and (max-width:1024px) {
+@media (min-width: 769px) and (max-width: 1024px) {
     header {
         padding: 15px;
         align-items: center;
@@ -100,7 +116,7 @@
     .signUpBtn {
         padding: 5px 10px;
         text-align: center;
-        font-size: .8em;
+        font-size: 0.8em;
         width: 100%;
     }
     header h2 {
@@ -127,7 +143,8 @@
     .release-card img {
         width: 50%;
     }
-    .best-sellers .release-card, .available .release-card {
+    .best-sellers .release-card,
+    .available .release-card {
         width: 33%;
     }
     .app-section {
@@ -170,9 +187,48 @@
     .footer-contact p {
         margin-bottom: 0;
     }
+
+    /*              book description page responsiveness */
+    .summary1 {
+        display: none;
+    }
+
+    .summary2 {
+        display: block;
+        margin: 1px auto;
+    }
+    .content img {
+        width: 30%;
+    }
+    .topp {
+        justify-content: start;
+        width: 100%;
+    }
+    .author h2 {
+        font-size: 1em;
+    }
+    .content .rating a {
+        font-size: 0.8em;
+    }
+    .content .topp {
+        gap: 2px;
+    }
+    .stock {
+        padding: 0 20px;
+        width: 100%;
+    }
+    body .stock button {
+        width: 45%;
+        font-size: 1em;
+        padding: 7px 5px;
+    }
+    body .continue button {
+        padding: 12px 30px;
+        width: 100%;
+    }
 }
 
-@media (min-width:631px) and (max-width:768px) {
+@media (min-width: 631px) and (max-width: 768px) {
     header {
         padding: 15px;
     }
@@ -200,7 +256,7 @@
     .signUpBtn {
         padding: 5px 10px;
         text-align: center;
-        font-size: .8em;
+        font-size: 0.8em;
         width: 100%;
     }
     header h2 {
@@ -227,7 +283,8 @@
     .release-card img {
         width: 80%;
     }
-    .best-sellers .release-card, .available .release-card {
+    .best-sellers .release-card,
+    .available .release-card {
         width: 45%;
     }
     .app-section {
@@ -287,7 +344,6 @@
     .footer-contact {
         padding: 10px 30px;
         gap: 10px;
-        width: 100vw;
     }
     .footer-contact p {
         margin-bottom: 0;
@@ -295,14 +351,58 @@
     .bottom img {
         width: 49%;
     }
+
+    /*              book description page responsiveness */
+    .summary1 {
+        display: none;
+    }
+
+    .summary2 {
+        display: block;
+        margin: 1px auto;
+    }
+    .content img {
+        width: 40%;
+        max-height: 400px;
+    }
+    .topp {
+        justify-content: start;
+        width: 100%;
+    }
+    .author h2 {
+        font-size: 1em;
+    }
+    .content .rating a {
+        font-size: 0.8em;
+    }
+    .content .topp {
+        gap: 2px;
+    }
+    .stock {
+        padding: 0 20px;
+        width: 100%;
+    }
+    body .stock button {
+        width: 45%;
+        font-size: 1em;
+        padding: 7px 5px;
+    }
+    body .continue button {
+        padding: 12px 30px;
+        width: 100%;
+    }
 }
 
-@media (min-width:577px) and (max-width:630px) {
+@media (min-width: 577px) and (max-width: 630px) {
     header {
         padding: 15px;
     }
+    nav #menu {
+        font-size: 1.5em;
+        display: block;
+    }
     ul li {
-        display: none;    
+        display: none;
     }
     ul {
         gap: 15px;
@@ -328,13 +428,13 @@
     .signUpBtn {
         padding: 5px 10px;
         text-align: center;
-        font-size: .8em;
+        font-size: 0.8em;
         width: 100%;
     }
     header h2 {
         font-size: 1.5em;
     }
-    .content {
+    body .content {
         padding: 100px 30px;
     }
     section {
@@ -355,7 +455,8 @@
     .release-card img {
         width: 80%;
     }
-    .best-sellers .release-card, .available .release-card {
+    .best-sellers .release-card,
+    .available .release-card {
         width: 45%;
     }
     .app-section {
@@ -415,7 +516,6 @@
     .footer-contact {
         padding: 10px 30px;
         gap: 10px;
-        width: 100vw;
     }
     .footer-contact p {
         margin-bottom: 0;
@@ -423,11 +523,52 @@
     .bottom img {
         width: 49%;
     }
+
+    /*              book description page responsiveness */
+    .summary1 {
+        display: none;
+    }
+
+    .summary2 {
+        display: block;
+        margin: 1px auto;
+    }
+    .content img {
+        width: 40%;
+        max-height: 400px;
+    }
+    .topp {
+        justify-content: start;
+        width: 100%;
+    }
+    .author h2 {
+        font-size: 1em;
+    }
+    .content .rating a {
+        font-size: 0.8em;
+    }
+    .stock {
+        padding: 0 20px;
+        width: 100%;
+    }
+    body .stock button {
+        width: 45%;
+        font-size: 1em;
+        padding: 7px 5px;
+    }
+    body .continue button {
+        padding: 12px 30px;
+        width: 100%;
+    }
 }
 
 @media screen and (max-width: 576px) {
     header {
         padding: 10px;
+    }
+    nav #menu {
+        font-size: 1.2em;
+        display: block;
     }
     ul li {
         display: none;
@@ -456,13 +597,14 @@
     .signUpBtn {
         padding: 3px 10px;
         text-align: center;
-        font-size: .8em;
+        font-size: 0.8em;
         width: 100%;
     }
     header h2 {
         font-size: 1.5em;
     }
-    .content {
+    body .content {
+        /* margin-top: 50px; */
         padding: 100px 30px;
     }
     section {
@@ -483,7 +625,8 @@
     .release-card img {
         width: 80%;
     }
-    .best-sellers .release-card, .available .release-card {
+    .best-sellers .release-card,
+    .available .release-card {
         width: 50%;
     }
     .app-section {
@@ -517,7 +660,7 @@
         width: 50%;
     }
     footer {
-        padding: 0px 0px;
+        padding: 0px;
     }
     footer .bottom {
         flex-wrap: wrap;
@@ -551,5 +694,53 @@
         width: 49%;
     }
 
+    body form {
+        width: 80%;
+    }
 
+    body .password input {
+        width: 100%;
+    }
+
+    form img {
+        width: 30px;
+    }
+
+    /*              book description page responsiveness */
+    .summary1 {
+        display: none;
+    }
+
+    .summary2 {
+        display: block;
+    }
+    .content img {
+        width: 60%;
+        max-height: 200px;
+    }
+    .content {
+        padding: 20px;
+    }
+    .author h2 {
+        font-size: 1em;
+    }
+    .content .rating a {
+        font-size: 0.8em;
+    }
+    .content .topp {
+        gap: 10px;
+    }
+    .stock {
+        padding: 0 20px;
+        width: 100%;
+    }
+    body .stock button {
+        width: 45%;
+        font-size: 1em;
+        padding: 7px 5px;
+    }
+    body .continue button {
+        padding: 12px 30px;
+        width: 100%;
+    }
 }
