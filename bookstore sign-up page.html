@@ -99,7 +99,9 @@
             outline: 1px solid rgb(240, 109, 130);
         }
 
-        button {
+        .button {
+            display: flex;
+            justify-content: center;
             width: 100%;
             background-color: rgb(240, 109, 130);
             color: white;
@@ -112,11 +114,11 @@
             transition: .3s;
         }
 
-        button:hover {
+        .button:hover {
             background-color: rgb(208, 86, 103);
         }
 
-        button:active {
+        .button:active {
             background-color: rgb(188, 86, 103);
         }
 
@@ -181,7 +183,7 @@
         <label for="storeAddress">Store Address</label>
         <input type="text" name="storeAddress" placeholder="Store Address" id="storeAddress" required>
 
-        <button>Sign Up</button>
+        <a href="./buyer's profile.html" class="button">Sign Up</a>
 
         <p class="text-center">By signing up, you agree with our <a href="">terms</a>.</p>
         <p class="text-center second">Already have an account? <a href="./login.html">Login</a>.</p>

@@ -16,11 +16,6 @@
         rel="stylesheet">
 
     <style>
-        /* @media screen and (max-width:576px) {
-            body form {
-                width: 80%;
-            }
-        } */
 
         form {
             margin: 40px auto;
@@ -62,7 +57,9 @@
             outline: 1px solid rgb(240, 109, 130);
         }
 
-        button {
+        .button {
+            display: flex;
+            justify-content: center;
             width: 100%;
             background-color: rgb(240, 109, 130);
             color: white;
@@ -75,11 +72,11 @@
             transition: .3s;
         }
 
-        button:hover {
+        .button:hover {
             background-color: rgb(208, 86, 103);
         }
 
-        button:active {
+        .button:active {
             background-color: rgb(188, 86, 103);
         }
 
@@ -147,7 +144,7 @@
             <label for="remember">Remember me</label>
         </div>
 
-        <a href=""><button>Login</button></a>
+        <a href="./Home page.html" class="button">Login</a>
 
         <p class="text-center "><a href="./forget password.html" class="text-dark fs-5">Forgot Password?</a></p>
         <p class="text-center second">Don't have an account? <a href="./sign-up.html">Sign Up</a></p>

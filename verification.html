@@ -43,7 +43,9 @@
             font-weight: 500;
         }
 
-        button {
+        .button {
+            display: flex;
+            justify-content: center;
             width: 100%;
             background-color: rgb(240, 109, 130);
             color: white;
@@ -56,11 +58,11 @@
             transition: 0.3s;
         }
 
-        button:hover {
+        .button:hover {
             background-color: rgb(208, 86, 103);
         }
 
-        button:active {
+        .button:active {
             background-color: rgb(188, 86, 103);
         }
 
@@ -126,7 +128,7 @@
             <input maxlength="1" value="" class="input" name="text" type="text" />
         </div>
         <p class="text-center ">Didn't receive the code?<a href="#">Resend</a></p>
-        <button>Submit</button>
+        <a href="./new password.html" class="button">Submit</a>
 
         <p class="text-center second">Don't have an account? <a href="./sign-up.html">Sign Up</a></p>
 
